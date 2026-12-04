@@ -66,7 +66,8 @@ youtube.com##ytd-rich-section-renderer:has(yt-talk-to-recs-view-model)
 youtube.com##ytd-rich-section-renderer:has-text("Explore more topics")
 
 ! Hide the "Related Content" carousel - it's already an algo feed idiots
-youtube.com###content-wrapper
+! Scoped to www - #content-wrapper is the main page body on music.youtube.com
+www.youtube.com###content-wrapper
 
 ! Hide Survey "What did you think of this video" rows
 youtube.com##ytd-inline-survey-renderer
@@ -136,6 +137,11 @@ youtube.com##ytd-shelf-renderer.ytd-item-section-renderer.style-scope > .ytd-she
 ! This only affects the site popups, standard auth flows still work
 ||accounts.google.com/gsi/*$xhr,script,3p
 
+!! Other google crap
+! Remove the ai mode voice search blah blah from the search box
+google.com##.dRYYxd
+
+
 ! Reddit garbage
 reddit.com##faceplate-tracker[noun="games_drawer"]
 
@@ -168,5 +174,3 @@ amazon.com##.rufus-panel-closed-to-peek.rufus-panel-container
 ! Additional global filters of limited value
 ###standard_banner-root
 ##.theme--dark.v-system-bar--fixed.v-system-bar
-
-
