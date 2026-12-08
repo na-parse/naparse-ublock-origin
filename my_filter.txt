@@ -33,8 +33,8 @@ youtube.com##ytd-rich-item-renderer:has(a[href*="start_radio=1"]:has-text(/^Mix 
 youtube.com##ytd-rich-item-renderer:has(a[href*="start_radio=1"]:has-text(/^My Mix/))
 
 ! Hide Podcast and Video Playlist suggestions on Home page
-youtube.com##ytd-rich-item-renderer:has(a[href]:has-text(/^Podcast/))
-youtube.com##ytd-rich-item-renderer:has-text("View full playlist")
+! Matches the "View full podcast" / "View full playlist" link by href (language-agnostic)
+youtube.com##ytd-rich-item-renderer:has(a[href^="/playlist?list="])
 
 ! More playlist suppression filters
 youtube.com##ytd-item-section-renderer:has-text("View full playlist")
@@ -140,6 +140,9 @@ youtube.com##ytd-shelf-renderer.ytd-item-section-renderer.style-scope > .ytd-she
 !! Other google crap
 ! Remove the ai mode voice search blah blah from the search box
 google.com##.dRYYxd
+
+!! This is the "Nuking Gemini Buttons" section
+google.com##.e5IPTd.Zmxtcf
 
 
 ! Reddit garbage
