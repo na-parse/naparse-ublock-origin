@@ -28,6 +28,9 @@ youtube.com##yt-thumbnail-overlay-badge-view-model:has(badge-shape[aria-label="N
 ! Hide the miniplayer pop up
 www.youtube.com##ytd-miniplayer
 
+! Hide the fullscreen button row (like, dislike, comments, share, Gemini, more)
+youtube.com##.ytp-fullscreen-quick-actions
+
 ! Hide the "Mix - " music playlist suggestions on Home page
 youtube.com##ytd-rich-item-renderer:has(a[href*="start_radio=1"]:has-text(/^Mix - /))
 youtube.com##ytd-rich-item-renderer:has(a[href*="start_radio=1"]:has-text(/^My Mix/))
