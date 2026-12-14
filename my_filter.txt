@@ -39,8 +39,13 @@ youtube.com##ytd-rich-item-renderer:has(a[href*="start_radio=1"]:has-text(/^My M
 ! Matches the "View full podcast" / "View full playlist" link by href (language-agnostic)
 youtube.com##ytd-rich-item-renderer:has(a[href^="/playlist?list="])
 
+! Hide "Station" cards (automated multi-video "live" playlists) on Home page
+! Matches the badge text - the badge class looks shared with real livestreams
+youtube.com##ytd-rich-item-renderer:has(.ytBadgeShapeText:has-text(/^Station$/i))
+
 ! More playlist suppression filters
-youtube.com##ytd-item-section-renderer:has-text("View full playlist")
+! Target the single .lockup card - ytd-item-section-renderer wraps the ENTIRE watch page sidebar
+youtube.com##.lockup.ytd-item-section-renderer:has-text("View full playlist")
 youtube.com##.lockup.ytd-item-section-renderer:has-text("Mix - ")
 youtube.com##.lockup.ytd-item-section-renderer:has-text("My Mix")
 
@@ -119,7 +124,8 @@ youtube.com##ytd-mini-guide-entry-renderer:has-text(Shorts)
 youtube.com##ytd-rich-section-renderer:has(#rich-shelf-header:has-text(Shorts))
 youtube.com##ytd-reel-shelf-renderer:has(.ytd-reel-shelf-renderer:has-text(Shorts))
 ! Hide shorts on the search results page
-youtube.com##ytd-item-section-renderer:has(h2:has-text(Shorts))
+! Scoped to ytd-search - unscoped, a Shorts shelf in the watch page sidebar hides the whole sidebar
+youtube.com##ytd-search ytd-item-section-renderer:has(h2:has-text(Shorts))
 ! Hide shorts tab on channel pages
 youtube.com##tp-yt-paper-tab:has(.tp-yt-paper-tab:has-text(Shorts))
 youtube.com##yt-tab-shape:has-text(/^Shorts$/)

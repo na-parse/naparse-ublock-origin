@@ -6,6 +6,7 @@ This is a repo to track and publish my personal uBlock Origin filter configurati
 - No YouTube Shorts
 - Legacy Style Thumbnail Grid layout (4+ per row)
 - No "Mix", "Podcast", etc auto-generated playlists
+- No "Station" automated multi-video "live" playlists
 - Remove the overlay in-thumbnail buttons
 - No miniplayer (only hides it, can still cause interactivity issues)
 - No like/comment/share/Gemini button row over fullscreen videos
