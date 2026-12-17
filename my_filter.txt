@@ -1,11 +1,16 @@
 !!! -- Youtube Management
 
-! Adjust video thumbnail size on home feed / subscription page 
-www.youtube.com##ytd-rich-grid-renderer:style(--ytd-rich-grid-items-per-row: 4 !important;)
-! Remove empty spaces in grid
+! Feed/Subscription page Fixes
+! Increase number of thumbnails per row (I use 4) and clean up empty spaces in the grid
+youtube.com##ytd-rich-grid-renderer:style(--ytd-rich-grid-items-per-row: 4 !important;)
 youtube.com##ytd-rich-grid-row,#contents.ytd-rich-grid-row:style(display: contents !important)
-! They're introduce algorithmic feeds IN SUBSCRIPTIONS.  Disgusting
-www.youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-section-renderer
+
+! Remove algrorithmic "Most Relevant" addition to Subscription feed
+youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-section-renderer
+
+! FUCK THAT NEW YOUTUBE VIDEO TITLE FONT FUCK THAT SHIT RIGHT OUT
+! Need to clear "cookies and site data" and refresh to take effect
+||fonts.gstatic.com/s/youtubemarquee/*$font
 
 ! Remove annoying UI stuff
 youtube.com###teaser-carousel
