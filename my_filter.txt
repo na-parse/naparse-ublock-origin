@@ -10,7 +10,9 @@ youtube.com##ytd-browse[page-subtype="subscriptions"] ytd-rich-section-renderer
 
 ! FUCK THAT NEW YOUTUBE VIDEO TITLE FONT FUCK THAT SHIT RIGHT OUT
 ! Need to clear "cookies and site data" and refresh to take effect
-||fonts.gstatic.com/s/youtubemarquee/*$font
+||fonts.gstatic.com/s/youtubemarquee/$font
+! Cosmetic fallback: force watch title back to Roboto even if Marquee loads from cache/SW
+youtube.com##h1.ytd-watch-metadata:style(font-family: Roboto, Arial, sans-serif !important; font-variation-settings: normal !important; font-weight: 700 !important)
 
 ! Remove annoying UI stuff
 youtube.com###teaser-carousel
