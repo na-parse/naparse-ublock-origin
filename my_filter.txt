@@ -191,5 +191,7 @@ amazon.com##.rufus-panel-closed-to-peek.rufus-panel-container
 
 
 ! Additional global filters of limited value
+! Third-party "sm-" chat widget floating "Chat" tab (site-agnostic)
+##.sm-visitor-app
 ###standard_banner-root
 ##.theme--dark.v-system-bar--fixed.v-system-bar
