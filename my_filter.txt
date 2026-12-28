@@ -195,3 +195,6 @@ amazon.com##.rufus-panel-closed-to-peek.rufus-panel-container
 ##.sm-visitor-app
 ###standard_banner-root
 ##.theme--dark.v-system-bar--fixed.v-system-bar
+
+! "GPC Detected" pop up (Fides consent banner)
+###fides-banner-container.fides-gpc-prompt-banner
