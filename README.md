@@ -34,6 +34,20 @@ in your way.
 
 Fuck that Rufus garbage.  For real.  Doing my best to keep it out of the browser.
 
+## Deploying (Windows / Firefox)
+
+```
+powershell -ExecutionPolicy Bypass -File deploy\update-firefox-win.ps1
+```
+
+Pushes `my_filter.txt` into uBO's "My filters" via a Firefox managed storage
+manifest (per-user registry key, no admin needed), then restart Firefox. It
+applies to every Firefox profile with uBO installed for the current Windows
+user; Firefox can't scope this to a single profile. Rerun
+after editing `my_filter.txt`. While deployed, uBO resets My filters to the
+file's content on every launch, so dashboard edits won't stick. Remove with
+`-Uninstall`.
+
 ## Original Credit
 
 Originated as a copy paste of `gijsdev`'s repository: `https://github.com/gijsdev/ublock-hide-yt-shorts`
