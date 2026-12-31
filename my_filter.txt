@@ -75,6 +75,9 @@ youtube.com##yt-button-view-model.ytd-menu-renderer:has(div.ytSpecButtonShapeNex
 youtube.com##yt-button-view-model:has(.you-chat-entrypoint-button)
 youtube.com##yt-button-view-model:has(button[aria-label="Ask"])
 
+! Remove the 'Ask' (Gemini chat) section in the video description
+youtube.com##yt-video-description-youchat-section-view-model
+
 ! 2025-08-10 They're testing a freaking AI chat box in the middle of the home page?!
 youtube.com##ytd-rich-section-renderer:has(yt-talk-to-recs-view-model)
 
@@ -101,6 +104,10 @@ youtube.com##ytd-message-renderer.ytd-live-chat-frame.style-scope:has-text("Chat
 ! Suppress under-video information boxes
 youtube.com##ytd-shelf-renderer:has-text('From health sources')
 youtube.com###clarify-box
+
+! Hide the Transcript section in the video description
+! Only hides this section - the transcript panel itself is not blocked
+youtube.com##ytd-video-description-transcript-section-renderer
 
 !! Revert the 2025 UI changes - mostly via https://www.reddit.com/user/AchernarB/
 ! Remove mouseover background from description boxes
